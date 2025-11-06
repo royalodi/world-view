@@ -1,0 +1,81 @@
+/* Dark Mode Styles */
+:root {
+    --primary-color: #3a86ff;
+    --secondary-color: #8338ec;
+    --accent-color: #ff006e;
+    --text-color: #f0f0f0;
+    --bg-color: #121212;
+    --card-bg: #1e1e1e;
+    --border-color: #333;
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+body {
+    color: var(--text-color);
+    background-color: var(--bg-color);
+}
+
+.search-box input, .timezone-select select, .form-group input {
+    background-color: #2a2a2a;
+    color: var(--text-color);
+    border-color: var(--border-color);
+}
+
+.search-suggestions, .clock-card, .weather-card, 
+.time-card, .calendar-card, .current-weather,
+.forecast-day, .event-form, .about-card {
+    background-color: var(--card-bg);
+    border-color: var(--border-color);
+}
+
+.detail-item {
+    background-color: rgba(58, 134, 255, 0.2);
+}
+
+.condition, .time-date, .date-display, .min-temp {
+    color: #aaa;
+}
+
+.theme-toggle button i.fa-moon {
+    opacity: 0;
+    transform: translateY(-20px);
+}
+
+.theme-toggle button i.fa-sun {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* FullCalendar Dark Mode Overrides */
+.fc-theme-standard .fc-scrollgrid,
+.fc-theme-standard .fc-list {
+    border-color: var(--border-color);
+}
+
+.fc-theme-standard th {
+    background-color: #2a2a2a;
+    border-color: var(--border-color);
+}
+
+.fc-theme-standard td {
+    border-color: var(--border-color);
+}
+
+.fc .fc-daygrid-day.fc-day-today {
+    background-color: rgba(58, 134, 255, 0.2);
+}
+
+.fc .fc-button {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.fc .fc-button:hover {
+    background-color: #2a75e6;
+    border-color: #2a75e6;
+}
+
+.fc .fc-button-primary:not(:disabled).fc-button-active {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather - WorldView</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/dark-mode.css" id="dark-mode-style" disabled>
+    <link rel="icon" href="assets/logo.png">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="assets/logo.png" alt="WorldView Logo">
+                <h1>WorldView</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li class="active"><a href="weather.html"><i class="fas fa-cloud-sun"></i> Weather</a></li>
+                    <li><a href="time.html"><i class="fas fa-clock"></i> Time</a></li>
+                    <li><a href="calendar.html"><i class="fas fa-calendar-alt"></i> Calendar</a></li>
+                    <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+                </ul>
+            </nav>
+            <div class="theme-toggle">
+                <button id="theme-toggle-btn">
+                    <i class="fas fa-moon"></i>
+                    <i class="fas fa-sun"></i>
+                </button>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main class="weather-page">
+        <div class="container">
+            <section class="weather-search">
+                <h2>Weather Forecast</h2>
+                <div class="search-box">
+                    <input type="text" id="weather-location" placeholder="Search for a city...">
+                    <button id="weather-search-btn"><i class="fas fa-search"></i></button>
+                    <div class="unit-toggle">
+                        <button class="active" id="celsius-btn">°C</button>
+                        <button id="fahrenheit-btn">°F</button>
+                    </div>
+                </div>
+                <div class="search-suggestions" id="weather-suggestions"></div>
+            </section>
+
+            <section class="current-weather">
+                <div class="weather-main">
+                    <div class="location-info">
+                        <h3 id="weather-city">--</h3>
+                        <p id="weather-country">--</p>
+                        <p id="weather-date">--</p>
+                    </div>
+                    <div class="weather-display">
+                        <div class="weather-icon">
+                            <i class="fas fa-question"></i>
+                        </div>
+                        <div class="weather-temp">
+                            <span id="current-temp">--</span>
+                            <span class="unit">°C</span>
+                        </div>
+                        <div class="weather-desc" id="weather-description">--</div>
+                    </div>
+                </div>
+                <div class="weather-details">
+                    <div class="detail-item">
+                        <i class="fas fa-temperature-high"></i>
+                        <span>Feels Like</span>
+                        <span id="feels-like">--°C</span>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-tint"></i>
+                        <span>Humidity</span>
+                        <span id="humidity">--%</span>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-wind"></i>
+                        <span>Wind</span>
+                        <span id="wind-speed">-- m/s</span>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-sun"></i>
+                        <span>Sunrise</span>
+                        <span id="sunrise">--:--</span>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-moon"></i>
+                        <span>Sunset</span>
+                        <span id="sunset">--:--</span>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-cloud"></i>
+                        <span>Clouds</span>
+                        <span id="clouds">--%</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="forecast">
+                <h3>5-Day Forecast</h3>
+                <div class="forecast-container" id="forecast-container">
+                    <!-- Filled by JavaScript -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 WorldView. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/weather.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Time - WorldView</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/dark-mode.css" id="dark-mode-style" disabled>
+    <link rel="icon" href="assets/logo.png">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="assets/logo.png" alt="WorldView Logo">
+                <h1>WorldView</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="weather.html"><i class="fas fa-cloud-sun"></i> Weather</a></li>
+                    <li class="active"><a href="time.html"><i class="fas fa-clock"></i> Time</a></li>
+                    <li><a href="calendar.html"><i class="fas fa-calendar-alt"></i> Calendar</a></li>
+                    <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+                </ul>
+            </nav>
+            <div class="theme-toggle">
+                <button id="theme-toggle-btn">
+                    <i class="fas fa-moon"></i>
+                    <i class="fas fa-sun"></i>
+                </button>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main class="time-page">
+        <div class="container">
+            <section class="time-controls">
+                <h2>Global Time Zones</h2>
+                <div class="time-search">
+                    <input type="text" id="timezone-search" placeholder="Search time zones...">
+                    <button id="timezone-search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="timezone-select">
+                    <select id="timezone-selector">
+                        <option value="">Select a timezone</option>
+                        <!-- Filled by JavaScript -->
+                    </select>
+                    <button id="add-timezone-btn">Add Clock</button>
+                </div>
+            </section>
+
+            <section class="world-clocks">
+                <div class="clock-container" id="clock-container">
+                    <!-- Default clocks -->
+                    <div class="clock-card" data-timezone="UTC">
+                        <div class="clock-header">
+                            <h3>UTC</h3>
+                            <button class="remove-clock"><i class="fas fa-times"></i></button>
+                        </div>
+                        <div class="clock-face">
+                            <div class="time-display">--:--:--</div>
+                            <div class="date-display">--</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 WorldView. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/time.js"></script>
+</body>
+</html>
